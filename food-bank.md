@@ -47,15 +47,16 @@ lede: Free groceries for our neighbors, every Friday, right here on campus.
   <ol>
     <li>Starting at {{ fb.numbers_from }}, scan your food bank card at the kiosk on the deck to get your number.</li>
     <li>Please have a seat anywhere while you wait.</li>
-    <li>We call numbers five at a time at the fellowship hall door.</li>
-    <li>When your number is called, come to the check-in desk and sign in.</li>
+    <li>We call numbers five at a time at the check-in desk.</li>
+    <li>When your number is called, come to the desk and check in with your card.</li>
   </ol>
   <p>No card yet? Press “No card” on the kiosk to get a number.</p>
 </section>
 
 <section aria-labelledby="signing-up">
   <h2 id="signing-up">Signing up</h2>
-  <p><strong>Your first visit.</strong> At the desk, we sign you up with your name, address, and the number of people in your household, and you sign a form stating that your household income is within the guidelines posted at the desk. No proof is needed, and you do not have to answer any other questions to receive food. You will receive food that same day. Your food bank card will be ready the following week.</p>
+  <p><strong>Who can receive food.</strong> To receive USDA food, your household income must be within the TEFAP income guidelines. Please check the chart posted at the desk. No proof of income is needed.</p>
+  <p><strong>Your first visit.</strong> At the desk, we sign you up with your name, address, and the number of people in your household, and you sign a form stating that your income is within those guidelines. You do not have to answer any other questions to receive food. You will receive food that same day. Your food bank card will be ready the following week.</p>
   <p><strong>Every visit.</strong> Please bring your card every week. We scan it at the desk to check you in, and that is how we report how many neighbors we serve to the Los Angeles Regional Food Bank. You also use it at the kiosk to get your number.</p>
   <p><strong>If you lose your card.</strong> Tell the desk. The first replacement is free, and after that a fee may apply.</p>
 </section>
