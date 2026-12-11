@@ -448,6 +448,9 @@ details.more[open] { padding-bottom: 0.5rem; }
   border-radius: var(--radius);
 }
 .notice p { margin: 0; }
+.rights-meta { margin: 0 0 1rem; }
+.rights-meta dt { font-weight: 800; color: var(--brown); }
+.rights-meta dd { margin: 0 0 0.5rem; }
 .contact-inline { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.6rem; }
 .contact-inline a { display: inline-flex; align-items: center; min-height: 44px; }
 

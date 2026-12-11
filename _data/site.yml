@@ -34,6 +34,10 @@ food_bank:
   hours_long: "12:00 to 2:00 PM"
   hours_ko: 낮 12시~2시
   volunteers_arrive: "10:30 AM"
+  numbers_from: "10:00 AM"          # number kiosk opens
+  numbers_from_ko: 오전 10시
+  phone: (747) 217-3311             # food bank info line
+  phone_link: "+17472173311"
 
 give:
   zelle: hanaufic@gmail.com
