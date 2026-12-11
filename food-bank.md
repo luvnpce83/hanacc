@@ -58,7 +58,6 @@ lede: Free groceries for our neighbors, every Friday, right here on campus.
   <p><strong>Who can receive food.</strong> To receive USDA food, your household income must be within the TEFAP income guidelines. Please check the chart posted at the desk. No proof of income is needed.</p>
   <p><strong>Your first visit.</strong> At the desk, we sign you up with your name, address, and the number of people in your household, and you sign a form stating that your income is within those guidelines. You do not have to answer any other questions to receive food. You will receive food that same day. Your food bank card will be ready the following week.</p>
   <p><strong>Every visit.</strong> Please bring your card every week. We scan it at the desk to check you in, and that is how we report how many neighbors we serve to the Los Angeles Regional Food Bank. You also use it at the kiosk to get your number.</p>
-  <p><strong>If you lose your card.</strong> Tell the desk. The first replacement is free, and after that a fee may apply.</p>
 </section>
 
 <section aria-labelledby="guidelines">
@@ -81,6 +80,7 @@ lede: Free groceries for our neighbors, every Friday, right here on campus.
 <section aria-labelledby="tips">
   <h2 id="tips">Helpful tips</h2>
   <ul>
+    <li>Lost your card? Tell the desk. The first replacement is free, and after that a fee may apply.</li>
     <li>Let a volunteer know about any allergies or special diets.</li>
     <li>Put cold and frozen food in the refrigerator or freezer soon after you get home.</li>
     <li>“Best by” dates are about quality, not safety. Infant formula is the exception.</li>
