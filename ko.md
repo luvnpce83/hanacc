@@ -45,7 +45,8 @@ lede: 1997년부터 투헝가(Tujunga)에서 함께 성경을 읽고, 이웃과 
 <section class="page-section" aria-labelledby="ko-food-bank">
   <h2 id="ko-food-bank">푸드뱅크</h2>
   <p>매주 금요일 {{ s.food_bank.hours_ko }}, 교회에서 이웃에게 식료품을 무료로 나눕니다. LA 지역 푸드뱅크(Los Angeles Regional Food Bank)의 협력 기관입니다.</p>
-  <p>봉사나 문의: <a href="mailto:{{ s.email_ufic }}">{{ s.email_ufic }}</a></p>
+  <p>{{ s.food_bank.numbers_from_ko }}부터 데크에 있는 키오스크에 푸드뱅크 카드를 스캔하면 번호를 받으실 수 있습니다. 신분증이나 소득 증명은 필요 없습니다. 자세한 안내는 <a href="{{ '/assets/files/food-bank-handout-ko.pdf' | relative_url }}">한국어 안내문(PDF)</a>에 있습니다.</p>
+  <p>문의: <a href="tel:{{ s.food_bank.phone_link }}">{{ s.food_bank.phone }}</a> · <a href="mailto:{{ s.email_ufic }}">{{ s.email_ufic }}</a></p>
 </section>
 
 <section class="page-section" aria-labelledby="ko-contact">

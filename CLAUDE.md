@@ -45,6 +45,8 @@
 | `index.html` | Home |
 | `visit.md`, `about.md`, `story.md` | Visit, About, Our Story |
 | `food-bank.md`, `one-table.md`, `missions.md` | 사역 세 페이지(메뉴의 Ministries) |
+| `food-bank-rights.md` | `/food-bank/your-rights/`: TEFAP 수혜자 권리 통지와 USDA 차별 금지 문구(LARFB 양식 원문 그대로) |
+| `assets/files/` | 푸드뱅크 안내문 PDF 4개 언어(`food-bank-handout-en/es/hy/ko.pdf`). 원본은 사이트 밖에서 만든다 |
 | `news.html`, `_posts/` | News & Events. 캘린더 embed나 안내 문장, 소식 목록 |
 | `give.md`, `ko.md`, `404.html` | Give, 한국어 안내, 없는 페이지 |
 | `assets/css/site.css`, `assets/js/site.js` | 스타일, 모바일 메뉴와 Ministries 드롭다운 |
@@ -113,7 +115,7 @@
 
 ## 지금 상태 (2026-11-01 기준, 일이 끝나면 이 절을 고친다)
 
-- **끝남:** 1차본 전체 페이지, DNS 기록, GitHub 도메인 확인, `url`/`baseurl` 전환, Squarespace 시안 정리
+- **끝남:** 1차본 전체 페이지, DNS 기록, GitHub 도메인 확인, `url`/`baseurl` 전환, Squarespace 시안 정리, 푸드뱅크 이용 안내와 Your rights 페이지, 4개 언어 안내문 PDF(2026-12-11)
 - **진행 중:**
   - 저장소 Settings → Pages의 DNS check가 "unsuccessful"(`NotServedByPagesError`)로 나왔다. DNS 기록 자체는 Google Dig로 맞는 것을 확인했다.
   - GitHub이 바꾸기 전의 DNS를 기억하고 있어서다(TTL 4시간). **Check again**을 누르고, 그래도 안 되면 Custom domain을 Remove → 다시 Save한다.
@@ -125,7 +127,6 @@
 - **1차본에서 뺀 `[확인 필요]`:** `plan.md` §9가 풀리면 해당 페이지에 넣는다.
   - Visit: 예배 언어, 주일학교, 예배 후 식사, 주차
   - Our Story: 토요일 홈리스 식사는 과거형으로만 썼다(지금도 하는지 모름).
-  - Food Bank: 이용 조건·준비물, 스페인어 안내
   - Missions: 지금 가는 횟수, 다음 일정
   - Give: PayPal 기부 버튼 링크, 지정 헌금 메모, 연말 영수증, 세금 공제 문구
   - 목회자 사진·소개
